@@ -65,4 +65,4 @@ cd ..
 
 ## Copyright
 
-2025 Dominik Zogg
+2026 Dominik Zogg
