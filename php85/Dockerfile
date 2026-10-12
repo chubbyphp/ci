@@ -20,7 +20,7 @@ RUN dnf install -y --nobest \
     php85-php-opcache \
     php85-php-pecl-apcu \
     php85-php-pecl-memcached \
-    php85-php-pecl-mongodb \
+    php85-php-pecl-mongodb2 \
     php85-php-pecl-redis \
     php85-php-pecl-swoole6 \
     php85-php-pecl-xdebug3 \
