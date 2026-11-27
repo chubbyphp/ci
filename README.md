@@ -28,6 +28,13 @@ docker push ghcr.io/chubbyphp/ci-php85:latest
 cd ..
 ```
 
+```sh
+cd php86
+docker build --platform linux/amd64 -t ghcr.io/chubbyphp/ci-php86:latest .
+docker push ghcr.io/chubbyphp/ci-php86:latest
+cd ..
+```
+
 ## Copyright
 
 2026 Dominik Zogg
